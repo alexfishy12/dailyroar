@@ -1,6 +1,6 @@
 <?php
-$host="***REMOVED***";
-$username="***REMOVED***";
-$password="***REMOVED***";
+$dbhost="***REMOVED***";
+$dbuser="***REMOVED***";
+$dbpass="***REMOVED***";
 $dbname="***REMOVED***db";
 ?>
