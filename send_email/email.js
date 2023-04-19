@@ -94,7 +94,7 @@ $(document).ready(function(){
         $("select#class_standing").append(selected_option);
     })
 
-    // select all curriculum
+    // "select all" and "remove all" buttons
 
     $("button#curriculum_select_all").on("click", function() {
         var options = $("select#curriculum option, this");
@@ -226,7 +226,7 @@ function send_email(email_data){
 function get_filter_options(){
     return new Promise(function(resolve) {
         $.ajax({
-            url: 'get_filter_options.php',
+            url: '../get_filter_options.php',
             dataType: 'text',
             type: 'GET',
             success: function (response, status) {
