@@ -251,8 +251,9 @@
         }
             
         //set baseURL for tracking link
-        $base_url = "http://***REMOVED***/~***REMOVED***/dailyroar/";
+        $base_url = "https://***REMOVED***/~***REMOVED***/dailyroar/";
 
+        $keanu_gif = "https://***REMOVED***/~***REMOVED***/dailyroar/assets/Keanu_Idle_Email-export.gif";
         
         // Send the email to each recipient using the mail() function
         foreach ($recipients as $recipient) {
