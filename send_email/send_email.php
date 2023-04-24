@@ -89,7 +89,7 @@
         $values_to_search = [];
 
         // start query
-        $query = "SELECT ID, FirstName, LastName, EmailAddress from ***REMOVED***db.TestStudents where ";
+        $query = "SELECT ID, FirstName, LastName, EmailAddress from ***REMOVED***db.Students where ";
 
         //paramCount
         $count = 0;
