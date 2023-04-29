@@ -89,7 +89,7 @@
         $values_to_search = [];
 
         // start query
-        $query = "SELECT ID, FirstName, LastName, EmailAddress from ***REMOVED***db.TestStudents where ";
+        $query = "SELECT ID, FirstName, LastName, EmailAddress from ***REMOVED***db.Students where ";
 
         //paramCount
         $count = 0;
@@ -251,8 +251,9 @@
         }
             
         //set baseURL for tracking link
-        $base_url = "http://***REMOVED***/~***REMOVED***/dailyroar/";
+        $base_url = "https://***REMOVED***/~***REMOVED***/dailyroar/";
 
+        $keanu_gif = "https://***REMOVED***/~***REMOVED***/dailyroar/assets/Keanu_Idle_Email-export.gif";
         
         // Send the email to each recipient using the mail() function
         foreach ($recipients as $recipient) {
