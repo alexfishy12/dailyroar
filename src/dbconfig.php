@@ -1,5 +1,5 @@
 <?php
-$dbhost="***REMOVED***";
+$dbhost="db";
 $dbuser="***REMOVED***";
 $dbpass="***REMOVED***";
 $dbname="***REMOVED***db2";
