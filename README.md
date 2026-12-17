@@ -105,7 +105,7 @@ A web application that serves as an email broadcasting system for Kean Universit
         // Loop through each hyperlink and replace the link URL
         foreach ($links as $link) {
             $url = $link->getAttribute('href');
-            $newUrl = 'https://***REMOVED***/~***REMOVED***/dailyroar/tracking.php?redirect_url=' . urlencode($url) . '&email_id='. $email_id .'&student_id='.$recipient_id . "&tracking_type=click";;
+            $newUrl = 'https://<your-domain>/tracking.php?redirect_url=' . urlencode($url) . '&email_id='. $email_id .'&student_id='.$recipient_id . "&tracking_type=click";;
             $link->setAttribute('href', $newUrl);
         }
 
@@ -136,23 +136,19 @@ A web application that serves as an email broadcasting system for Kean Universit
   - **LinkedIn**: https://www.linkedin.com/in/alexjfisher
 
 - Pankati Patel
-  - **Email**: ***REMOVED***@kean.edu
   - **LinkedIn**: https://www.linkedin.com/in/pankatipatel
 
 - Uko Ebreso
-  - **Email**: ***REMOVED***@kean.edu
   - **LinkedIn**: https://www.linkedin.com/in/uko-ebreso-85b6091b4
 
 - Kevin Parra
-  - **Email**: ***REMOVED***@kean.edu
   - **LinkedIn**: https://www.linkedin.com/in/kevin-parra-5823401b8
 
 - Nicholas Moffa
-  - **Email**: ***REMOVED***@kean.edu
   - **LinkedIn**: https://www.linkedin.com/in/nicholas-moffa
 
 ## Acknowledgments
 
-We would like to thank Jing-Chiou Liou, Ph.D. (***REMOVED***@kean.edu) who advised us during our Spring 2023 Graduate Capstone for this project.
+We would like to thank Jing-Chiou Liou, Ph.D. who advised us during our Spring 2023 Graduate Capstone for this project.
 
 ---
